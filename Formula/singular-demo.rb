@@ -1,11 +1,11 @@
 class SingularDemo < Formula
   desc "Play the Singular demos with tutorial-stepper"
   homepage "https://github.com/lambdasistemi/singular-demo"
-  url "https://github.com/lambdasistemi/singular-demo/archive/refs/tags/v0.19.0-1.tar.gz"
-  sha256 "4b16873e625f3c4ddcda36e11adc23aaa5c1aa2a980c0118cd22de62521477f2"
-  version "0.19.0-1"
+  url "https://github.com/lambdasistemi/singular-demo/archive/refs/tags/v1.1.0-1.tar.gz"
+  sha256 "a5b06712c3897870e1845e58ed2504fe3c9cd442c8950990d94566ac49b2d806"
+  version "1.1.0-1"
 
-  depends_on "lambdasistemi/tap/singular@0.19"
+  depends_on "lambdasistemi/tap/singular@1.1"
   depends_on "lambdasistemi/tap/tx-inspect"
   depends_on "lambdasistemi/tap/tx-diff"
   depends_on "jq"
@@ -21,8 +21,8 @@ class SingularDemo < Formula
     # with the version file the commands look for beside the contracts file.
     # (A plain copy: installing across kegs with metadata preserved is refused on macOS.)
     pkgshare.mkpath
-    FileUtils.cp Formula["lambdasistemi/tap/singular@0.19"].libexec/"share/plutus.json", pkgshare/"plutus.json"
-    FileUtils.cp Formula["lambdasistemi/tap/singular@0.19"].libexec/"share/version.txt", pkgshare/"version.txt"
+    FileUtils.cp Formula["lambdasistemi/tap/singular@1.1"].libexec/"share/plutus.json", pkgshare/"plutus.json"
+    FileUtils.cp Formula["lambdasistemi/tap/singular@1.1"].libexec/"share/version.txt", pkgshare/"version.txt"
     (bin/"singular-demo").write <<~EOS
       #!/bin/bash
       # singular-demo: play the Singular demos with tutorial-stepper's terminal face.
@@ -36,7 +36,7 @@ class SingularDemo < Formula
         auto="--auto"
         shift
       fi
-      runtime="#{Formula["lambdasistemi/tap/singular@0.19"].opt_libexec}"
+      runtime="#{Formula["lambdasistemi/tap/singular@1.1"].opt_libexec}"
       export PATH="$runtime/bin:$PATH" blueprint="$runtime/share/plutus.json"
       # $auto is --auto or empty, split on purpose
       # shellcheck disable=SC2086

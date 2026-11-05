@@ -1,9 +1,9 @@
 class SingularDemo < Formula
   desc "Play the Singular demos with tutorial-stepper"
   homepage "https://github.com/lambdasistemi/singular-demo"
-  url "https://github.com/lambdasistemi/singular-demo/archive/refs/tags/v1.1.0-1.tar.gz"
-  sha256 "a5b06712c3897870e1845e58ed2504fe3c9cd442c8950990d94566ac49b2d806"
-  version "1.1.0-1"
+  url "https://github.com/lambdasistemi/singular-demo/archive/refs/tags/v1.1.0-2.tar.gz"
+  sha256 "532aa5106a1339de36ebbbdad3b62b0972984dc5b692baa8dfdf2b116c82016b"
+  version "1.1.0-2"
 
   depends_on "lambdasistemi/tap/singular@1.1"
   depends_on "lambdasistemi/tap/tx-inspect"

@@ -1,9 +1,9 @@
 class TxSign < Formula
   desc "Encrypted signing-key vault and detached witness emitter for Cardano"
   homepage "https://github.com/lambdasistemi/cardano-tx-tools"
-  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.3.0/tx-sign-0.2.3.0-aarch64-darwin.tar.gz"
-  sha256 "5f883b780a0ec77f13ad5cbb27917637d96388187daaf4eec4784caba3a6fc39"
-  version "0.2.3.0"
+  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.4.0/tx-sign-0.2.4.0-aarch64-darwin.tar.gz"
+  sha256 "2b4b0be7d862878debbf14163fd4f31953d9aed2b5118f9788a1d43900de7adc"
+  version "0.2.4.0"
 
 
   def install

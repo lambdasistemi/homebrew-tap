@@ -1,9 +1,9 @@
 class TxInspect < Formula
   desc "Render Conway transactions as structured, human-readable reports"
   homepage "https://github.com/lambdasistemi/cardano-tx-tools"
-  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.3.0/tx-inspect-0.2.3.0-aarch64-darwin.tar.gz"
-  sha256 "436a78602f1eb5a75eb02f86339006e0f909e47b05717af0340d76283d018ece"
-  version "0.2.3.0"
+  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.4.0/tx-inspect-0.2.4.0-aarch64-darwin.tar.gz"
+  sha256 "1c79ffcdf3eddde05cda404d21fe9ed5326dec980df73a852816c1b1848aa718"
+  version "0.2.4.0"
 
 
   def install

@@ -1,9 +1,9 @@
 class TxFetch < Formula
   desc "Walk a closure of Conway transactions over Blockfrost and write one CBOR per tx"
   homepage "https://github.com/lambdasistemi/cardano-tx-tools"
-  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.3.0/tx-fetch-0.2.3.0-aarch64-darwin.tar.gz"
-  sha256 "e2ee5a6ccae594338337f144cf5d5a9afa8109a4b8aa577e43ac1155e5f4a562"
-  version "0.2.3.0"
+  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.4.0/tx-fetch-0.2.4.0-aarch64-darwin.tar.gz"
+  sha256 "3a7c52ee392202e6b9f72490cf428155f9b43c6db25bd4ca68961dce08b8053b"
+  version "0.2.4.0"
 
 
   def install

@@ -1,9 +1,9 @@
 class TxDiff < Formula
   desc "Compare Conway transactions with blueprint-aware data diffs"
   homepage "https://github.com/lambdasistemi/cardano-tx-tools"
-  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.3.0/tx-diff-0.2.3.0-aarch64-darwin.tar.gz"
-  sha256 "7c3e3a558f38d1cdf409c3a8ba5e3137f6825e7e127d7a30e856c183c2aaf92f"
-  version "0.2.3.0"
+  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.4.0/tx-diff-0.2.4.0-aarch64-darwin.tar.gz"
+  sha256 "0fcde72e19b24950858793246de14c684bc87e1bb6611bc84e89205c51c3fc18"
+  version "0.2.4.0"
 
 
   def install

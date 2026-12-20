@@ -1,9 +1,9 @@
 class TxGraph < Formula
-  desc "Deprecated compatibility symlink for cq-rdf body"
-  homepage "https://github.com/lambdasistemi/cardano-ledger-rdf"
-  url "https://github.com/lambdasistemi/cardano-ledger-rdf/releases/download/v0.4.0.0/tx-graph-0.4.0.0-aarch64-darwin.tar.gz"
-  sha256 "e430fe593f10d25ce3752530a31d01df8d01fd623edb5584dd830e74da1b219c"
-  version "0.4.0.0"
+  desc "Emit Conway transactions and operator-entity overlays as RDF"
+  homepage "https://github.com/lambdasistemi/cardano-tx-tools"
+  url "https://github.com/lambdasistemi/cardano-tx-tools/releases/download/v0.2.4.0/tx-graph-0.2.4.0-aarch64-darwin.tar.gz"
+  sha256 "5b97bed8ac1199f1119c6f634f3194df97c2cd75c472c23aadf243543d694ee5"
+  version "0.2.4.0"
 
 
   def install
@@ -12,8 +12,8 @@ class TxGraph < Formula
   end
 
   test do
-output = shell_output("#{bin}/tx-graph 2>&1", 0)
-assert_match "--rules", output
+output = shell_output("#{bin}/tx-graph 2>&1", 1)
+assert_match "operator-entity overlay + body emitter", output
 
   end
 end

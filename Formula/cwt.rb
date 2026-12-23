@@ -1,9 +1,9 @@
 class Cwt < Formula
   desc "Cardano wallet operator: keep a signing key in an age vault, check, sign and submit transactions"
   homepage "https://github.com/lambdasistemi/cardano-wallet-tools"
-  url "https://github.com/lambdasistemi/cardano-wallet-tools/releases/download/v0.13.0/cwt-0.13.0-aarch64-darwin.tar.gz"
-  sha256 "f8e93379e195879b416e16f30fee824f5c3a8e4966e79491731650a3e6527c89"
-  version "0.13.0"
+  url "https://github.com/lambdasistemi/cardano-wallet-tools/releases/download/v0.14.0/cwt-0.14.0-aarch64-darwin.tar.gz"
+  sha256 "22736a9b93a28be90b5660533820dc302b4739406fd7c0cd4135db4a24b69a02"
+  version "0.14.0"
 
 
   def install
@@ -12,7 +12,7 @@ class Cwt < Formula
   end
 
   test do
-assert_match "cwt 0.13.0-commit-237841b665bf0037227830c1ea9fe88ff0dd9d31", shell_output("#{bin}/cwt --version")
+assert_match "cwt 0.14.0-commit-e66c0eb65ed333f13f411b7f85c920dae1fb8e9d", shell_output("#{bin}/cwt --version")
 system "#{bin}/cwt", "--help"
 system "#{bin}/cwt", "bundle", "check", "--help"
 system "#{bin}/cwt", "send", "--help"
